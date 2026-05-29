@@ -1,0 +1,314 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #1c2127;
+  color: #f6f7f9;
+}
+
+.app-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 24px;
+}
+
+.section-header {
+  margin-bottom: 24px;
+}
+
+.section-header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  color: #f6f7f9;
+  margin-bottom: 4px;
+}
+
+.section-header p {
+  color: #8f99a8;
+  font-size: 14px;
+}
+
+/* KPI Cards */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.kpi-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.kpi-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #8f99a8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.kpi-value {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.kpi-value.green { color: #32a467; }
+.kpi-value.blue  { color: #4c90f0; }
+.kpi-value.amber { color: #ec9a3c; }
+.kpi-value.violet{ color: #9881f3; }
+
+.kpi-sub {
+  font-size: 12px;
+  color: #8f99a8;
+}
+
+/* Dashboard layout */
+.dashboard-body {
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  gap: 20px;
+  align-items: start;
+}
+
+.dashboard-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+/* Table wrapper */
+.table-wrapper {
+  overflow: auto;
+}
+
+.bp5-table-container {
+  border-radius: 4px;
+}
+
+/* Force flex centering inside every Blueprint table cell */
+.bp5-table-cell {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Consultores panel */
+.consultor-area {
+  margin-bottom: 16px;
+}
+
+.consultor-area-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: #8f99a8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 8px;
+}
+
+.consultor-name {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+  font-size: 13px;
+  color: #d3d8de;
+}
+
+.consultor-avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+/* Produccion section */
+.produccion-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* Reventa section */
+.reventa-flow {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.flow-step {
+  display: flex;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.flow-step-connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+.flow-step-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.flow-step-line {
+  width: 2px;
+  flex: 1;
+  min-height: 12px;
+  background: #2d333d;
+  margin: 4px 0;
+}
+
+.flow-step-card {
+  flex: 1;
+  margin-bottom: 12px;
+}
+
+.flow-items {
+  margin: 8px 0;
+}
+
+.flow-item-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 0;
+  font-size: 13px;
+  color: #8f99a8;
+  border-bottom: 1px solid #2d333d;
+}
+
+.flow-item-row:last-child {
+  border-bottom: none;
+}
+
+.flow-subtotal {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f6f7f9;
+}
+
+/* Productos section */
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.producto-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.producto-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #f6f7f9;
+}
+
+.producto-cat {
+  font-size: 12px;
+  color: #8f99a8;
+  margin-top: 2px;
+}
+
+.cost-breakdown {
+  margin-top: 12px;
+}
+
+.cost-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  font-size: 13px;
+  border-bottom: 1px solid #2d333d;
+}
+
+.cost-row.total {
+  font-weight: 600;
+  color: #f6f7f9;
+  border-bottom: none;
+  padding-top: 8px;
+}
+
+.cost-row span:first-child { color: #8f99a8; }
+.cost-row span:last-child  { color: #d3d8de; }
+.cost-row.total span:last-child { color: #f6f7f9; }
+
+.margen-bar-bg {
+  height: 4px;
+  background: #2d333d;
+  border-radius: 2px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.margen-bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  background: #32a467;
+}
+
+/* Navbar brand */
+.brand-logo {
+  font-weight: 700;
+  font-size: 16px;
+  color: #f6f7f9;
+  letter-spacing: -0.3px;
+}
+
+.brand-logo span {
+  color: #4c90f0;
+}
+
+/* Tree node value */
+.tree-node-value {
+  margin-left: auto;
+  font-size: 12px;
+  font-weight: 600;
+  color: #4c90f0;
+  padding-right: 8px;
+}
+
+.bp5-tree-node-label {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
